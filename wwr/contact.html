@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Rapid Rush Whitewater Rafting</title>
-    <meta name="description" content="Contact Rapid Rush Whitewater Rafting for trip inquiries, reservations, website feedback, location details, and to meet our river team.">
+    <meta name="description" content="Contact Rapid Rush Whitewater Rafting for trip questions, reservations, website feedback, location details, and to meet our river team.">
     <meta name="author" content="Kely Jane Lopez Gan">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
     <header>
-        <img src="images/logo.jpg" alt="Rapid Rush Whitewater Rafting">
+        <img src="images/logo.jpg" alt="Rapid Rush Whitewater Rafting Logo">
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -23,81 +23,86 @@
         </nav>
     </header>
 
-    <main>
-        <section class="contact-info">
-            <h1>Contact Us</h1>
-            <p><strong>Address:</strong> 420 River Canyon Road, Moab, UT 84532</p>
-            <p><strong>Phone:</strong> <a href="tel:+14355550194">(435) 555-0194</a></p>
-            <p><strong>Email:</strong> <a href="mailto:info@rapidrushrafting.com">info@rapidrushrafting.com</a></p>
-
-            <div class="map-container">
-                <!-- Replace src with your Google Maps embed link and ensure style="border:0" is removed -->
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.0!2d-109.5498!3d38.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDM0JzIzLjkiTiAxMDnCsDMyJzU5LjMiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="360" height="240" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Rapid Rush Whitewater Rafting Location Map">
-                </iframe>
-            </div>
+    <main class="contact-main">
+        <section class="company-header-info">
+            <h1>Rapid Rush Whitewater Rafting</h1>
+            <p>420 River Canyon Road, Moab, UT 84532</p>
+            <p><a href="tel:+14355550194">+1 (435) 555-0194</a></p>
+            <p><a href="mailto:info@rapidrushrafting.com">info@rapidrushrafting.com</a></p>
         </section>
 
-        <section class="employees">
-            <h2>Meet Our Team</h2>
-            <div class="employee-profiles">
+        <section class="map-and-form">
+            <div class="map-column">
+                <!-- Paste Google Maps embed iframe here and REMOVE style="border:0" -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.0!2d-109.5498!3d38.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDM0JzIzLjkiTiAxMDnCsDMyJzU5LjMiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="420" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Rapid Rush Whitewater Rafting Location Map">
+                </iframe>
+            </div>
+
+            <form class="wireframe-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-row purpose-row">
+                    <span class="row-label">Message Purpose</span>
+                    <div class="radio-group" role="radiogroup" aria-label="Message Purpose">
+                        <label for="purpose-general">
+                            <input type="radio" id="purpose-general" name="purpose" value="General Inquiry" required>
+                            General Inquiry
+                        </label>
+                        <label for="purpose-reservation">
+                            <input type="radio" id="purpose-reservation" name="purpose" value="Reservation Question">
+                            Reservation Question
+                        </label>
+                        <label for="purpose-suggestion">
+                            <input type="radio" id="purpose-suggestion" name="purpose" value="Website Suggestion">
+                            Website Suggestion
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-row message-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="form-row checkbox-row">
+                    <span class="row-label" aria-hidden="true"></span>
+                    <label class="checkbox-label" for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
+                        Please Subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <div class="form-row submit-row">
+                    <span class="row-label" aria-hidden="true"></span>
+                    <button type="submit" class="wireframe-submit">Get in Touch!</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="team-band">
+            <h2>We Are Here to Serve You</h2>
+            <div class="team-cards">
                 <figure>
-                    <img src="images/employee2.jpg" alt="Liam Vance, Lead River Guide">
+                    <img src="images/staff1.jpg" alt="Liam Vance, Lead River Guide">
                     <figcaption>Liam Vance — Lead River Guide</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/employee1.jpg" alt="Maya Lin, Reservations Coordinator">
+                    <img src="images/staff2.jpg" alt="Maya Lin, Reservations Coordinator">
                     <figcaption>Maya Lin — Reservations Coordinator</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/employee4.jpg" alt="Carlos Rivera, Safety and Equipment Manager">
+                    <img src="images/staff3.jpg" alt="Carlos Rivera, Safety and Equipment Manager">
                     <figcaption>Carlos Rivera — Safety and Equipment Manager</figcaption>
                 </figure>
             </div>
-        </section>
-
-        <section class="contact-form-section">
-            <h2>Send Us a Message</h2>
-            <form class="contact-form" action="#" method="post">
-                <div class="form-field">
-                    <label for="fullname">Name:</label>
-                    <input type="text" id="fullname" name="fullname" required>
-                </div>
-
-                <div class="form-field">
-                    <label for="email">Email Address:</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-
-                <fieldset class="form-field">
-                    <legend>Purpose of Message:</legend>
-                    <label class="radio-option" for="purpose-general">
-                        <input type="radio" id="purpose-general" name="purpose" value="General Inquiry" required>
-                        General Inquiry
-                    </label>
-                    <label class="radio-option" for="purpose-reservation">
-                        <input type="radio" id="purpose-reservation" name="purpose" value="Reservation Question">
-                        Reservation Question
-                    </label>
-                    <label class="radio-option" for="purpose-suggestion">
-                        <input type="radio" id="purpose-suggestion" name="purpose" value="Website Suggestion">
-                        Website Suggestion
-                    </label>
-                </fieldset>
-
-                <div class="form-field">
-                    <label for="message">Message:</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-
-                <div class="form-field newsletter-field">
-                    <label class="checkbox-option" for="newsletter">
-                        <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
-                        Please subscribe me to the monthly newsletter
-                    </label>
-                </div>
-
-                <button type="submit" class="submit-button">Send Message</button>
-            </form>
         </section>
     </main>
 

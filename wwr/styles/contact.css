@@ -1,174 +1,205 @@
+< !DOCTYPE html > <html lang="en" > <head > <meta charset="UTF-8" > <meta name="viewport" content="width=device-width, initial-scale=1.0" > <title > Contact Us | Rapid Rush Whitewater Rafting</title > <meta name="description" content="Contact Rapid Rush Whitewater Rafting for trip questions, reservations, website feedback, location details, and to meet our river team." > <meta name="author" content="Kely Jane Lopez Gan" > <link rel="stylesheet" href="styles/rafting.css" > </head > <body > <header > <img src="images/logo.jpg" alt="Rapid Rush Whitewater Rafting Logo" > <nav > <ul > <li > <a href="index.html" > Home</a > </li > <li > <a href="about.html" > About Us</a > </li > <li > <a href="trips.html" > Trips</a > </li > <li > <a href="contact.html" > Contact Us</a > </li > </ul > </nav > </header > <main class="contact-main" > <section class="company-header-info" > <h1 > Rapid Rush Whitewater Rafting</h1 > <p > 420 River Canyon Road,
+Moab,
+UT 84532</p > <p > <a href="tel:+14355550194" > + 1 (435) 555-0194</a > </p > <p > <a href="mailto:info@rapidrushrafting.com" > info@rapidrushrafting.com</a > </p > </section > <section class="map-and-form" > <div class="map-column" > < !-- Paste Google Maps embed iframe here and REMOVE style="border:0" -- > <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.0!2d-109.5498!3d38.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDM0JzIzLjkiTiAxMDnCsDMyJzU5LjMiVw!5e0!3m2!1sen!2sus!4v1700000000000"
+width="420"
+height="360"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade"
+title="Rapid Rush Whitewater Rafting Location Map" > </iframe > </div > <form class="wireframe-form" action="#" method="post" > <div class="form-row" > <label for="name" > Name</label > <input type="text" id="name" name="name" placeholder="Placeholder" required > </div > <div class="form-row" > <label for="email" > Email</label > <input type="email" id="email" name="email" placeholder="Placeholder" required > </div > <div class="form-row purpose-row" > <span class="row-label" > Message Purpose</span > <div class="radio-group" role="radiogroup" aria-label="Message Purpose" > <label for="purpose-general" > <input type="radio" id="purpose-general" name="purpose" value="General Inquiry" required > General Inquiry </label > <label for="purpose-reservation" > <input type="radio" id="purpose-reservation" name="purpose" value="Reservation Question" > Reservation Question </label > <label for="purpose-suggestion" > <input type="radio" id="purpose-suggestion" name="purpose" value="Website Suggestion" > Website Suggestion </label > </div > </div > <div class="form-row message-row" > <label for="message" > Message</label > <textarea id="message" name="message" rows="4" placeholder="Type here" required > </textarea > </div > <div class="form-row checkbox-row" > <span class="row-label" aria-hidden="true" > </span > <label class="checkbox-label" for="newsletter" > <input type="checkbox" id="newsletter" name="newsletter" value="subscribe" > Please Subscribe me to the monthly newsletter </label > </div > <div class="form-row submit-row" > <span class="row-label" aria-hidden="true" > </span > <button type="submit" class="wireframe-submit" > Get in Touch !</button > </div > </form > </section > <section class="team-band" > <h2 > We Are Here to Serve You</h2 > <div class="team-cards" > <figure > <img src="images/staff1.jpg" alt="Liam Vance, Lead River Guide" > <figcaption > Liam Vance — Lead River Guide</figcaption > </figure > <figure > <img src="images/staff2.jpg" alt="Maya Lin, Reservations Coordinator" > <figcaption > Maya Lin — Reservations Coordinator</figcaption > </figure > <figure > <img src="images/staff3.jpg" alt="Carlos Rivera, Safety and Equipment Manager" > <figcaption > Carlos Rivera — Safety and Equipment Manager</figcaption > </figure > </div > </section > </main > <footer > <p > &copy;
+2026 | Rapid Rush Whitewater Rafting | Kely Jane Lopez Gan</p > <nav class="socialmedia" > <a href="https://facebook.com" > <img src="images/facebook.jpg" alt="Facebook" > </a > <a href="https://linkedin.com" > <img src="images/linkedin.jpg" alt="LinkedIn" > </a > <a href="https://instagram.com" > <img src="images/instagram.jpg" alt="Instagram" > </a > </nav > </footer > </body > </html >
 /* =========================================================
-   Contact Us Page Styles (contact.html)
+   Wireframe Layout for Contact Us Page
    ========================================================= */
 
-/* Reusable containers & section spacing */
-.contact-page-container {
-    max-width: 960px;
+.contact-main {
+    max-width: 1000px;
     margin: 0 auto;
-    padding: 1.5rem 1rem 3rem;
+    padding: 1.5rem 1rem 2.5rem;
 }
 
-.contact-section {
-    margin-bottom: 2.5rem;
+/* Centered company block matching wireframe */
+.company-header-info {
+    text-align: center;
+    margin-bottom: 1.75rem;
 }
 
-.contact-section h1,
-.contact-section h2 {
-    margin-top: 0;
-    margin-bottom: 1rem;
-    color: #102a43;
+.company-header-info h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.75rem;
+    color: #111827;
 }
 
-/* Top wireframe area: Company info (left) + Embedded Google Map (right) */
-.contact-details-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-    align-items: start;
+.company-header-info p {
+    margin: 0.2rem 0;
+    font-weight: 600;
+    color: #1f2937;
 }
 
-.company-info p {
-    margin: 0.5rem 0;
-    color: #1f2933;
-}
-
-.company-info a {
+.company-header-info a {
     color: #0b4f6c;
     text-decoration: underline;
 }
 
-.company-info a:hover,
-.company-info a:focus-visible {
-    color: #062f42;
-}
-
-.map-box iframe {
-    display: block;
-    width: 100%;
-    max-width: 420px;
-    height: 240px;
-    border: 2px solid #102a43;
-    border-radius: 6px;
-}
-
-/* Employee profiles (at least 3 employees with captions/titles) */
-.employee-grid {
+/* Two-column split: Left map, Right form */
+.map-and-form {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 2rem;
+    align-items: start;
+    margin-bottom: 2.25rem;
 }
 
-.employee-card {
-    margin: 0;
-    text-align: center;
-    background-color: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 0.75rem;
-}
-
-.employee-card img {
+.map-column iframe {
     display: block;
     width: 100%;
-    height: 190px;
-    object-fit: cover;
+    height: 360px;
+    border: 2px solid #374151;
     border-radius: 4px;
 }
 
-.employee-card figcaption {
-    margin-top: 0.6rem;
-    font-weight: 600;
-    color: #102a43;
-}
-
-/* Contact form layout & shared input/control styling */
-.contact-form {
+/* Form rows matching wireframe label + control alignment */
+.wireframe-form {
     display: flex;
     flex-direction: column;
-    gap: 1.1rem;
-    max-width: 640px;
+    gap: 0.75rem;
 }
 
 .form-row {
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.form-row.purpose-row,
+.form-row.message-row {
+    align-items: start;
 }
 
 .form-row label,
-.radio-fieldset legend {
-    font-weight: 600;
-    color: #102a43;
+.row-label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #111827;
 }
 
-/* Shared control rule (avoids repeating border, radius, padding, and focus styles) */
-.form-control {
+/* Shared input & textarea rule */
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row textarea {
     width: 100%;
     box-sizing: border-box;
-    padding: 0.65rem 0.75rem;
+    padding: 0.5rem 0.65rem;
     font-family: inherit;
-    font-size: 1rem;
-    color: #102a43;
+    font-size: 0.95rem;
+    color: #111827;
     background-color: #ffffff;
-    border: 1.5px solid #334e68;
+    border: 1.5px solid #4b5563;
     border-radius: 4px;
 }
 
-.form-control:focus {
-    outline: 3px solid #0b4f6c;
+.form-row input::placeholder,
+.form-row textarea::placeholder {
+    color: #6b7280;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+    outline: 2px solid #0b4f6c;
     outline-offset: 1px;
     border-color: #0b4f6c;
 }
 
-textarea.form-control {
-    resize: vertical;
-    min-height: 120px;
-}
-
-.radio-fieldset {
+.radio-group {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
-    padding: 0.85rem 1rem;
-    border: 1.5px solid #334e68;
-    border-radius: 4px;
-    background-color: #f8fafc;
+    gap: 0.45rem;
 }
 
-.choice-label {
+.radio-group label,
+.checkbox-label {
     display: flex;
     align-items: center;
     gap: 0.5rem;
     font-weight: 400;
-    color: #102a43;
+    color: #111827;
     cursor: pointer;
 }
 
-.choice-label input[type="radio"],
-.choice-label input[type="checkbox"] {
-    width: 1.05rem;
-    height: 1.05rem;
-    accent-color: #0b4f6c;
-    cursor: pointer;
-}
-
-/* Distinct, high-contrast submit button (avoiding generic "Submit" text in HTML) */
-.submit-btn {
-    align-self: flex-start;
-    padding: 0.8rem 1.6rem;
+.wireframe-submit {
+    width: 100%;
+    padding: 0.6rem 1rem;
     font-family: inherit;
-    font-size: 1rem;
-    font-weight: 700;
-    color: #ffffff;
-    background-color: #0b4f6c;
-    border: 2px solid #0b4f6c;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #111827;
+    background-color: #e5e7eb;
+    border: 1.5px solid #4b5563;
     border-radius: 4px;
     cursor: pointer;
 }
 
-.submit-btn:hover,
-.submit-btn:focus-visible {
-    background-color: #063246;
-    border-color: #063246;
+.wireframe-submit:hover,
+.wireframe-submit:focus-visible {
+    background-color: #d1d5db;
+}
+
+/* "We Are Here to Serve You" 3-employee strip */
+.team-band {
+    background-color: #f3f4f6;
+    border: 1.5px solid #4b5563;
+    padding: 1.25rem 1.5rem 1.75rem;
+}
+
+.team-band h2 {
+    margin: 0 0 1.25rem;
+    text-align: center;
+    font-size: 1.35rem;
+    color: #111827;
+}
+
+.team-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.team-cards figure {
+    margin: 0;
+}
+
+.team-cards img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 160px;
+    margin: 0 auto 0.5rem;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.team-cards figcaption {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+@media (max-width: 768px) {
+    .map-and-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+
+    .row-label[aria-hidden="true"] {
+        display: none;
+    }
+
+    .team-cards {
+        grid-template-columns: 1fr;
+    }
 }
