@@ -405,3 +405,231 @@ main {
 }
 
 .trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+}
+
+.trips-table th,
+.trips-table td {
+    border: 1px solid #d1d5db;
+    padding: 0.85rem 1rem;
+    text-align: left;
+}
+
+.trips-table thead th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-family: var(--heading-font);
+}
+
+.trips-table tbody tr:nth-child(even) {
+    background-color: var(--light-bg);
+}
+
+/* =========================================================
+   Contact Us Page Styles (contact.html)
+   ========================================================= */
+
+.contact-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 2.5rem;
+}
+
+.contact-main section {
+    margin-bottom: 2.25rem;
+}
+
+.contact-main .company-header-info {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.contact-main .company-header-info h1 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-main .company-header-info p {
+    margin: 0.25rem 0;
+    font-weight: 600;
+}
+
+.contact-main .company-header-info a {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.contact-main .map-and-form {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.contact-main .map-column iframe {
+    display: block;
+    width: 100%;
+    height: 360px;
+    border: 2px solid var(--primary-color);
+    border-radius: 4px;
+}
+
+.contact-main .wireframe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.contact-main .form-row {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.contact-main fieldset.form-row {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.contact-main fieldset.form-row legend {
+    margin-bottom: 0.35rem;
+}
+
+.contact-main .form-row.message-row {
+    align-items: start;
+}
+
+.contact-main .form-row label,
+.contact-main .row-label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.contact-main .form-row input[type="text"],
+.contact-main .form-row input[type="email"],
+.contact-main .form-row textarea {
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    font-family: var(--paragraph-font);
+    font-size: 0.95rem;
+    color: var(--text-color);
+    background-color: var(--white);
+    border: 1.5px solid var(--border-color);
+    border-radius: 4px;
+}
+
+.contact-main .form-row input::placeholder,
+.contact-main .form-row textarea::placeholder {
+    color: #595959;
+}
+
+.contact-main .form-row input:focus,
+.contact-main .form-row textarea:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 1px;
+    border-color: var(--primary-color);
+}
+
+.contact-main .radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding-left: 128px;
+}
+
+.contact-main .radio-group label,
+.contact-main .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.contact-main .radio-group input[type="radio"],
+.contact-main .checkbox-label input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.contact-main .wireframe-submit {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    font-family: var(--paragraph-font);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+    background-color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-main .wireframe-submit:hover,
+.contact-main .wireframe-submit:focus-visible {
+    background-color: #082642;
+    border-color: #082642;
+}
+
+.contact-main .team-band {
+    background-color: var(--light-bg);
+    border: 1.5px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1.5rem;
+    margin-bottom: 0;
+}
+
+.contact-main .team-band h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 1.25rem;
+}
+
+.contact-main .team-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.contact-main .team-cards figure {
+    margin: 0;
+}
+
+.contact-main .team-cards img {
+    display: block;
+    width: 170px;
+    height: 155px;
+    max-width: 100%;
+    margin: 0 auto 0.5rem;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 2px solid var(--primary-color);
+}
+
+.contact-main .team-cards figcaption {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* =========================================================
+   Footer Styles (All Pages)
+   ========================================================= */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1
