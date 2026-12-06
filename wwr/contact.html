@@ -33,25 +33,23 @@
 
         <section class="map-and-form">
             <div class="map-column">
-                <!-- Paste Google Maps embed iframe here and REMOVE style="border:0" -->
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.0!2d-109.5498!3d38.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDM0JzIzLjkiTiAxMDnCsDMyJzU5LjMiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="420" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Rapid Rush Whitewater Rafting Location Map">
-                </iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3104.0!2d-109.5498!3d38.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDM0JzIzLjkiTiAxMDnCsDMyJzU5LjMiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="420" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Rapid Rush Whitewater Rafting Location Map"></iframe>
             </div>
 
-            <form class="wireframe-form" action="#" method="post">
+            <form class="wireframe-form" method="post">
                 <div class="form-row">
                     <label for="name">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Placeholder" required>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
                 </div>
 
                 <div class="form-row">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
                 </div>
 
-                <div class="form-row purpose-row">
-                    <span class="row-label">Message Purpose</span>
-                    <div class="radio-group" role="radiogroup" aria-label="Message Purpose">
+                <fieldset class="form-row purpose-row">
+                    <legend class="row-label">Message Purpose</legend>
+                    <div class="radio-group">
                         <label for="purpose-general">
                             <input type="radio" id="purpose-general" name="purpose" value="General Inquiry" required>
                             General Inquiry
@@ -65,18 +63,18 @@
                             Website Suggestion
                         </label>
                     </div>
-                </div>
+                </fieldset>
 
                 <div class="form-row message-row">
                     <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea>
                 </div>
 
                 <div class="form-row checkbox-row">
                     <span class="row-label" aria-hidden="true"></span>
                     <label class="checkbox-label" for="newsletter">
                         <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
-                        Please Subscribe me to the monthly newsletter
+                        Please subscribe me to the monthly newsletter
                     </label>
                 </div>
 
@@ -109,13 +107,13 @@
     <footer>
         <p>&copy; 2026 | Rapid Rush Whitewater Rafting | Kely Jane Lopez Gan</p>
         <nav class="socialmedia">
-            <a href="https://facebook.com">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
                 <img src="images/facebook.jpg" alt="Facebook">
             </a>
-            <a href="https://linkedin.com">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
                 <img src="images/linkedin.jpg" alt="LinkedIn">
             </a>
-            <a href="https://instagram.com">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
                 <img src="images/instagram.jpg" alt="Instagram">
             </a>
         </nav>
